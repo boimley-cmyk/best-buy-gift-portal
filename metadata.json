@@ -1,0 +1,6 @@
+{
+  "name": "Best Buy Coupon Portal",
+  "description": "Exclusive promotional portal to claim premium Best Buy store discount codes and digital coupons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
